@@ -1,0 +1,26 @@
+# RSS Feed Monitoring Application - Dependencies
+
+# RSS & Web Scraping
+feedparser==6.0.11
+beautifulsoup4==4.12.3
+requests==2.31.0
+lxml==5.1.0
+
+# Database
+sqlalchemy==2.0.25
+
+# NLP & Text Analysis
+spacy==3.7.2
+textblob==0.18.0
+
+# Dashboard & Visualization
+streamlit==1.30.0
+plotly==5.18.0
+pandas==2.1.4
+wordcloud==1.9.3
+matplotlib==3.8.2
+pillow==10.2.0
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2024.1
